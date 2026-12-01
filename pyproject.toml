@@ -33,10 +33,10 @@ dev = [
     "docker>=7.1.0",
     "loq>=0.1.0a3",
     "prek>=0.3.1",
-    "pyright>=1.1.408",
     "pytest-cov>=6.0.0",
     "pytest-xdist>=3.6.0",
     "pytest>=9.0.2",
+    "ty>=1",
 ]
 
 [project.urls]
@@ -69,9 +69,3 @@ filterwarnings = ["error"]
 omit = [
     "tests/test_integration.py",
 ]
-
-[tool.pyright]
-include = ["src", "tests"]
-typeCheckingMode = "strict"
-venvPath = "."
-venv = ".venv"

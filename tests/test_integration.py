@@ -95,7 +95,7 @@ def example_script():
 @pytest.fixture(scope="module")
 def resource(container: Container, example_script: str) -> dict[str, str]:
     with open(example_script, mode="rb") as f:
-        container.put_archive("/tmp/", f)  # pyright: ignore[reportUnknownMemberType]
+        container.put_archive("/tmp/", f)
 
     result = container.exec_run("python /tmp/example.py", stdout=True, stderr=True)
     assert result.exit_code == 0, result.output
