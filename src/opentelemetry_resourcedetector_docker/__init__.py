@@ -3,7 +3,7 @@ import re
 from importlib.metadata import version
 
 from opentelemetry.sdk.resources import Resource, ResourceDetector
-from opentelemetry.semconv._incubating.attributes.container_attributes import (  # pyright: ignore[reportMissingTypeStubs]
+from opentelemetry.semconv._incubating.attributes.container_attributes import (
     CONTAINER_ID,
     CONTAINER_RUNTIME,
 )
